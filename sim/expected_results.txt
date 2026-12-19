@@ -1,0 +1,8 @@
+Expected testbench markers (values may vary by simulator):
+
+[PASS] Five-stage pipeline smoke test completed.
+[INFO] PC=<simulator value> WB_VALID=<value> WB_DATA=<value>
+[PASS] Interrupt request and redirect path exercised.
+[PASS] RISC processor system test finished.
+
+These are expected markers, not a captured simulator log.
